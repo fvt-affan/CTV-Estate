@@ -99,7 +99,7 @@ const PropertyShowcase = () => {
             </div>
             
             {/* Overlapping Floating Price Tag */}
-            <div className="absolute -bottom-4 -left-4 bg-emerald-500 text-[#0d2a1f] px-6 py-4 rounded-2xl shadow-[0_15px_30px_rgba(16,185,129,0.2)] animate-float border border-emerald-400/20">
+            <div className="absolute -bottom-4 -left-4 bg-emerald-500 text-[#0d3628] px-6 py-4 rounded-2xl shadow-[0_15px_30px_rgba(16,185,129,0.2)] animate-float border border-emerald-400/20">
               <p className="text-[10px] font-bold uppercase tracking-wider opacity-80 mb-0.5">Investment Starts</p>
               <h4 className="text-xl font-extrabold tracking-tight">$450,000</h4>
             </div>

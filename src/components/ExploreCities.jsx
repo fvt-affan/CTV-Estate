@@ -9,13 +9,13 @@ const cities = [
   },
   {
     id: 2,
-    name: "Lahore",
+    name: "New York",
     properties: "540+ Properties",
     img: "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=600&fit=crop&q=80",
   },
   {
     id: 3,
-    name: "Karachi",
+    name: "Los Angeles",
     properties: "780+ Properties",
     img: "https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=600&fit=crop&q=80",
   },
